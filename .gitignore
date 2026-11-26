@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*~
+*.swp
+
+# IDE
+.idea/
+.vscode/
+
+# Logs / local runtime
+*.log
+error_log
